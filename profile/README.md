@@ -8,7 +8,7 @@ We do this by providing [Snakemake modules](https://snakemake.readthedocs.io/en/
 Please visit our [ReadTheDocs](https://hydra-genetics.readthedocs.io/en/latest/) for more information about using hydra-genetics.
 
 ## Pipelines built using Hydra-Genetics
-A list of pipelines built with Hydra-Genetics [can be found here](https://github.com/hydra-genetics/hydra-genetics-pipelines).
+A list of pipelines built with Hydra-Genetics can be found in the [hydra-genetics-pipelines](https://github.com/hydra-genetics/hydra-genetics-pipelines) repository. More pipelines are listed by [Clinical Genomics Uppsala](https://github.com/clinical-genomics-uppsala).
 
 ## Repositories 
 
@@ -184,5 +184,5 @@ Build script for a vagrant machine that can be used by Windows/OSX/Linux users t
 
 We welcome contributions! Before opening a pull request, please read our
 [contributing guidelines](https://github.com/hydra-genetics/.github/blob/main/CONTRIBUTING.md).
-In short: comment on an issue and wait to be assigned before starting work.
+In short: comment on an issue or open a new one, and wait to be assigned before starting work.
 Issues labelled `maintainers` are reserved for the core team.
