@@ -179,3 +179,10 @@ Repositories used to set up an environment for users using Windows or OSX, or an
 Build script for a vagrant machine that can be used by Windows/OSX/Linux users to run Snakemake in combination with singularity, will not work for ARM CPU systems.
 
 #### <s>[hydra-genetics/multipass](https://github.com/hydra-genetics/multipass)</s>
+
+## Contributing
+
+We welcome contributions! Before opening a pull request, please read our
+[contributing guidelines](https://github.com/hydra-genetics/.github/blob/main/CONTRIBUTING.md).
+In short: comment on an issue and wait to be assigned before starting work.
+Issues labelled `maintainers` are reserved for the core team.
